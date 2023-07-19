@@ -14,6 +14,8 @@
 
 8. Replace all contents with attached [XDebug Configuration](https://github.com/DefectiveSoftworks/WhiskeyDock/wiki/Installation-and-Setup#configurations) below. (dGp)
 
+9. Exit and save changes. Shift + Z + Z (or :wq).
+
 ### Windows
 ```cmd script
 chdir Z:\Projects
