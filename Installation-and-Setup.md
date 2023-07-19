@@ -4,7 +4,7 @@
 
 3. Navigate inside cloned WhiskeyCMS directory.
 
-4. Run batch/bash script to configure Hosts file to point whiskeybox.local domain to 192.168.33.10.
+4. *(Skip to 5 if you've already done this step prior)* Run batch/bash script to configure Hosts file to point whiskeybox.local domain to 192.168.33.10.
 
 5. Bring the whiskeybox virtual machine up.
 
@@ -12,7 +12,7 @@
 
 7. Open `/etc/php/8.1/mods-available/xdebug.ini` file for editing.
 
-8. Replace all contents with attached [XDebug Configuration](https://github.com/DefectiveSoftworks/WhiskeyDock/wiki/Installation-and-Setup#configurations) below.
+8. Replace all contents with attached [XDebug Configuration](https://github.com/DefectiveSoftworks/WhiskeyDock/wiki/Installation-and-Setup#configurations) below. (dGp)
 
 ### Windows
 ```cmd script
@@ -22,7 +22,9 @@ chdir WhiskeyCMS
 start .\scripts\whiskeybox_vm_install.cmd
 vagrant up
 vagrant ssh
-vi /etc/php/8.1/mods-available/xdebug.ini
+sudo vi /etc/php/8.1/mods-available/xdebug.ini
+sudo service apache2 restart
+sudo service php8.1-fpm restart
 ```
 
 ### Unix *(Untested/Unknown)*
@@ -34,10 +36,12 @@ chmod +x ./scripts/whiskeybox_vm_install.sh
 ./scripts/whiskeybox_vm_install
 vagrant up
 vagrant ssh
-vi /etc/php/8.1/mods-available/xdebug.ini
+sudo vi /etc/php/8.1/mods-available/xdebug.ini
+sudo service apache2 restart
+sudo service php8.1-fpm restart
 ```
 
-### Configurations
+### XDebug Configuration
 ```ini
 zend_extension=xdebug.so
 xdebug.mode=debug
