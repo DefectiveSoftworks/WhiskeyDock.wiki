@@ -1,10 +1,18 @@
-1. Navigate inside your local Projects directory.
+1. Navigate to your local Projects directory.
 
-2. Clone WhiskeyCMS.
+2. Clone WhiskeyCMS from remote.
 
 3. Navigate inside cloned WhiskeyCMS directory.
 
-4. Bring the whiskeybox virtual machine up.
+4. Run batch/bash script to configure Hosts file to point whiskeybox.local domain to 192.168.33.10.
+
+5. Bring the whiskeybox virtual machine up.
+
+6. SSH into whiskeybox virtual machine.
+
+7. Open `/etc/php/8.1/mods-available/xdebug.ini` file for editing.
+
+8. Replace all contents with attached [XDebug Configuration] (https://github.com/DefectiveSoftworks/WhiskeyDock/wiki/Installation-and-Setup#configurations) below.
 
 ### Windows
 ```cmd script
