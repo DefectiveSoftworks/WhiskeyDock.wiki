@@ -12,7 +12,7 @@
 
 7. Open `/etc/php/8.1/mods-available/xdebug.ini` file for editing.
 
-8. Replace all contents with attached [XDebug Configuration] (https://github.com/DefectiveSoftworks/WhiskeyDock/wiki/Installation-and-Setup#configurations) below.
+8. Replace all contents with attached [XDebug Configuration](https://github.com/DefectiveSoftworks/WhiskeyDock/wiki/Installation-and-Setup#configurations) below.
 
 ### Windows
 ```cmd script
